@@ -154,4 +154,5 @@ DeepGesture/Packages/packages-lock.json
 OpenHumanDataset/
 Recordings/
 *.meta
+**.meta
 DeepGesture/Assets/TextMesh Pro/
