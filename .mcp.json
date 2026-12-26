@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "unity-mcp": {
+      "type": "stdio",
+      "command": "${USERPROFILE}/.unity/relay/relay_win.exe",
+      "args": [
+        "--mcp",
+        "--project-path",
+        "D:/OpenHuman/DeepGesture-Unity/DeepGesture"
+      ]
+    }
+  }
+}

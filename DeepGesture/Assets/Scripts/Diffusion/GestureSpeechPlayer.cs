@@ -54,6 +54,12 @@ namespace DeepGesture {
             }
         }
 
+        // Players grouped under this object, or every active player in the scene if there are none.
+        private GesturePlayer[] GetGesturePlayers() {
+            GesturePlayer[] gestures = GetComponentsInChildren<GesturePlayer>();
+            return gestures.Length > 0 ? gestures : FindObjectsByType<GesturePlayer>();
+        }
+
         public void PlayAnimation() {
             if (AudioSource != null) {
                 AudioSource.time = Timestamp;
@@ -66,8 +72,7 @@ namespace DeepGesture {
                 AudioSource.Play();
             }
 
-            GesturePlayer[] gestures = GetComponentsInChildren<GesturePlayer>();
-            // GesturePlayer[] gestures = FindObjectsOfType<GesturePlayer>();
+            GesturePlayer[] gestures = GetGesturePlayers();
             foreach (GesturePlayer gesture in gestures) {
                 gesture.PlayAnimation();
             }
@@ -77,8 +82,7 @@ namespace DeepGesture {
             if (AudioSource != null) {
                 AudioSource.Stop();
             }
-            GesturePlayer[] gestures = GetComponentsInChildren<GesturePlayer>();
-            // GesturePlayer[] gestures = FindObjectsOfType<GesturePlayer>();
+            GesturePlayer[] gestures = GetGesturePlayers();
             foreach (GesturePlayer gesture in gestures) {
                 gesture.StopAnimation();
             }
