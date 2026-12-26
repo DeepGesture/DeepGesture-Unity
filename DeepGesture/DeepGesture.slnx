@@ -1,0 +1,9 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Unity.Barracuda.csproj" />
+  <Project Path="Unity.Barracuda.ONNX.csproj" />
+  <Project Path="Unity.Barracuda.MacBLAS.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Unity.Barracuda.Editor.csproj" />
+  <Project Path="Unity.Barracuda.BurstBLAS.csproj" />
+</Solution>
